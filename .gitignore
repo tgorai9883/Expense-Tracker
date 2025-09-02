@@ -1,0 +1,31 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Java / Gradle
+*.iml
+build/
+bin/
+.gradle/
+!**/gradle/wrapper/gradle-wrapper.jar
+
+# Node / CDK
+node_modules/
+cdk.out/
+
+# Python venvs
+dsenv/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+
+
+# Env/Secrets
+.env
+*.pem
+*.key
